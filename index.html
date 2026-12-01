@@ -452,6 +452,26 @@ html.js .pj.rv{opacity:1;transform:none;filter:none}
 .hero h1 .l{display:block;width:max-content;margin:0}
 .hero h1 .l+.l{margin-left:.65em}
 </style>
+<style>
+/* skills: clear card grid on desktop and mobile */
+#about .about-skills{opacity:1!important;transform:none!important;filter:none!important}
+#about .about-skills .skills-columns{display:grid;grid-template-columns:minmax(0,1fr);gap:2.8rem}
+#about .about-skills .skills-columns>div{min-width:0}
+#about .about-skills h3{font-size:1.7rem;margin:0 0 1.1rem;color:#fff}
+#about .about-skills .skill-cloud{display:grid;gap:1px;background:#383838;border:1px solid #383838;border-radius:14px;overflow:hidden}
+#about .about-skills .skills-columns>div:first-child .skill-cloud{grid-template-columns:repeat(6,minmax(0,1fr))}
+#about .about-skills .skills-columns>div:last-child .skill-cloud{grid-template-columns:repeat(4,minmax(0,1fr))}
+#about .about-skills .skill-cloud span{display:flex;align-items:center;min-width:0;min-height:64px;padding:.9rem 1rem;border:0;border-radius:0;background:#0d0d0d;color:#f2f2f2;font:500 1rem/1.35 var(--sans);transform:none}
+#about .about-skills .skills-columns>div:first-child .skill-cloud span{justify-content:center;text-align:center;min-height:88px}
+#about .about-skills .skill-cloud span:hover{background:#1a1a1a;color:#fff}
+@media(max-width:900px){
+#about .about-skills .skills-columns>div:first-child .skill-cloud{grid-template-columns:repeat(3,minmax(0,1fr))}
+#about .about-skills .skills-columns>div:last-child .skill-cloud{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){
+#about .about-skills .skills-columns>div:first-child .skill-cloud{grid-template-columns:repeat(2,minmax(0,1fr))}
+#about .about-skills .skills-columns>div:first-child .skill-cloud span{min-height:72px}
+#about .about-skills .skill-cloud span{padding:.8rem;font-size:1rem}}
+</style>
 </head>
 <body>
 <div id="bar"></div><div id="glow"></div><div id="cur"></div>
